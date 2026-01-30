@@ -1,5 +1,3 @@
-# User Guide
-
 This guide helps you set up the environment and run the CLARANS clustering analysis.
 
 ## Prerequisites
