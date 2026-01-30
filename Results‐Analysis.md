@@ -1,5 +1,3 @@
-# Results & Analysis
-
 This section discusses the performance of CLARANS on the Mall Customers dataset and compares it with the K-Means algorithm.
 
 ## Dataset Overview
