@@ -1,5 +1,3 @@
-# Implementation Details
-
 The project is implemented in Python using `numpy` for efficient numerical computations. The core logic is encapsulated within the `CLARANS` class.
 
 ## Core Components
