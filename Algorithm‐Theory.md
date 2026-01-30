@@ -1,5 +1,3 @@
-# Algorithm Theory
-
 ## Concepts
 
 **CLARANS** (Clustering Large Applications based on RANdomized Search) was proposed by Ng and Han in 1994 to address the scalability issues of partitioning methods like PAM (Partitioning Around Medoids).
